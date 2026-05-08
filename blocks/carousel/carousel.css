@@ -1,0 +1,85 @@
+.carousel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel > div {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.carousel > div::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel > div > div {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  position: relative;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--spacing-l) var(--spacing-m);
+  background-color: var(--accent-color);
+  color: var(--white);
+}
+
+.carousel > div > div picture {
+  position: absolute;
+  inset: 0;
+}
+
+.carousel > div > div picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.4;
+}
+
+.carousel > div > div h2 {
+  position: relative;
+  color: var(--white);
+  font-size: var(--heading-font-size-xl);
+  font-weight: 400;
+  margin-bottom: var(--spacing-s);
+  max-width: 600px;
+}
+
+.carousel > div > div p {
+  position: relative;
+  color: var(--white);
+  max-width: 500px;
+}
+
+.carousel > div > div a {
+  position: relative;
+  color: var(--white);
+  border: 1px solid var(--white);
+  padding: 12px 24px;
+  display: inline-block;
+  margin-top: var(--spacing-s);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.carousel > div > div a:hover {
+  background-color: var(--white);
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+@media (width >= 900px) {
+  .carousel > div > div {
+    min-height: 500px;
+    padding: var(--spacing-xl) var(--spacing-l);
+  }
+
+  .carousel > div > div h2 {
+    font-size: var(--heading-font-size-xxl);
+  }
+}

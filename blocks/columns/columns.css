@@ -1,6 +1,9 @@
 .columns > div {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  gap: var(--spacing-m);
+  justify-content: center;
+  padding: var(--spacing-l) 0;
 }
 
 .columns img {
@@ -8,7 +11,24 @@
 }
 
 .columns > div > div {
-  order: 1;
+  flex: 1 1 150px;
+  text-align: center;
+  padding: var(--spacing-s);
+}
+
+.columns > div > div h3 {
+  font-size: 33px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 var(--spacing-xs);
+  line-height: 1;
+}
+
+.columns > div > div p {
+  font-size: var(--body-font-size-s);
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.4;
 }
 
 .columns > div > .columns-img-col {
@@ -21,13 +41,16 @@
 
 @media (width >= 900px) {
   .columns > div {
-    align-items: center;
-    flex-direction: unset;
-    gap: 24px;
+    flex-wrap: nowrap;
+    gap: var(--spacing-l);
   }
 
   .columns > div > div {
     flex: 1;
     order: unset;
+  }
+
+  .columns > div > div h3 {
+    font-size: 42px;
   }
 }

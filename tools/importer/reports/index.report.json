@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.almacgroup.com/",
+  "path": "index",
+  "timestamp": "2026-05-06T09:17:18.781Z",
+  "title": "Partnering to Advance Human Health - Almac",
+  "template": "homepage",
+  "blocks": [
+    "carousel",
+    "columns",
+    "cards",
+    "cards",
+    "cards",
+    "cards",
+    "hero"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": ["https://www.almacgroup.com/"],
+      "description": "Corporate homepage with hero carousel, key metrics, business unit cards, news feed, events listing, and newsletter signup CTA",
+      "blocks": [
+        {
+          "name": "carousel",
+          "instances": [".c-banner.js-banner"]
+        },
+        {
+          "name": "columns",
+          "instances": [".c-stats.js-stats"]
+        },
+        {
+          "name": "cards",
+          "instances": [".c-news-panels__slider.js-news-panels", ".c-box-link-title-image .o-grid.u-flex-align-stretch", ".c-event-panels__background"]
+        },
+        {
+          "name": "hero",
+          "instances": [".c-map-parallax section"]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1-hero",
+          "name": "Hero Carousel",
+          "selector": ".c-banner.js-banner",
+          "style": null,
+          "blocks": ["carousel"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2-intro",
+          "name": "Company Introduction",
+          "selector": ".c-home__intro",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [".c-home__intro .o-wrapper p"]
+        },
+        {
+          "id": "section-3-stats",
+          "name": "Key Metrics",
+          "selector": ".c-stats.js-stats",
+          "style": "light-grey",
+          "blocks": ["columns"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4-news",
+          "name": "Latest News",
+          "selector": "article.o-grid.o-grid--full",
+          "style": null,
+          "blocks": ["cards"],
+          "defaultContent": ["article.o-grid h2"]
+        },
+        {
+          "id": "section-5-locations",
+          "name": "Locations Map",
+          "selector": ".c-map-parallax",
+          "style": "grey",
+          "blocks": ["hero"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6-business-units",
+          "name": "Business Unit Cards",
+          "selector": ".c-box-link-title-image",
+          "style": null,
+          "blocks": ["cards"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-7-events",
+          "name": "Upcoming Events",
+          "selector": ".c-event-panels__background",
+          "style": "dark",
+          "blocks": ["cards"],
+          "defaultContent": []
+        },
+        {
+          "id": "section-8-newsletter",
+          "name": "Newsletter Signup",
+          "selector": ".c-page-footer__updates",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [".c-page-footer__updates h3", ".c-page-footer__updates a.c-btn2"]
+        }
+      ]
+    }
+  ]
+}
