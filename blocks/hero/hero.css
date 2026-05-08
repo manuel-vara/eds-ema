@@ -5,23 +5,19 @@
 
 .hero {
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
-}
-
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+  padding: var(--spacing-xl) var(--spacing-m);
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
 }
 
 .hero picture {
   position: absolute;
   z-index: -1;
   inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
 }
 
 .hero img {
@@ -30,8 +26,40 @@
   height: 100%;
 }
 
+.hero h1,
+.hero h2 {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--text-color);
+  font-weight: 300;
+  font-size: var(--heading-font-size-xl);
+}
+
+.hero p {
+  text-align: center;
+}
+
+.hero a.button:any-link {
+  border-color: var(--accent-color);
+  background-color: transparent;
+  color: var(--text-color);
+  margin-top: var(--spacing-s);
+}
+
+.hero a.button:hover {
+  background-color: var(--accent-color);
+  color: var(--white);
+}
+
 @media (width >= 900px) {
   .hero {
-    padding: 40px 32px;
+    padding: var(--spacing-xl) var(--spacing-l);
+    min-height: 400px;
+  }
+
+  .hero h1,
+  .hero h2 {
+    font-size: var(--heading-font-size-xxl);
   }
 }
